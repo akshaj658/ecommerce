@@ -1,0 +1,56 @@
+.filters {
+  display: grid;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.filters__tabs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filters__tab {
+  border: 1px solid rgba(135, 206, 235, 0.24);
+  background: rgba(255, 255, 255, 0.04);
+  color: #dbefff;
+  padding: 10px 16px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.filters__tab--active {
+  background: linear-gradient(135deg, #8fd7ff, #4c8fcb);
+  color: #081019;
+  border-color: transparent;
+}
+
+.filters__controls {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.filters__field {
+  display: grid;
+  gap: 8px;
+}
+
+.filters__label {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.filters__select {
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(135, 206, 235, 0.24);
+  background: rgba(7, 12, 20, 0.84);
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .filters__controls {
+    grid-template-columns: 1fr;
+  }
+}

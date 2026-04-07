@@ -1,0 +1,112 @@
+.wishlist-page {
+  padding: 24px 20px 40px;
+}
+
+.wishlist-page__eyebrow {
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.78rem;
+  color: #87ceeb;
+}
+
+.wishlist-page__title {
+  color: #f7fbff;
+  margin: 0;
+}
+
+.wishlist-page__empty {
+  margin-top: 20px;
+  padding: 28px 20px;
+  border-radius: 24px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(135, 206, 235, 0.14);
+}
+
+.wishlist-page__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.wishlist-page__card {
+  display: grid;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 22px;
+  padding: 18px;
+  text-align: left;
+  border: 1px solid rgba(135, 206, 235, 0.18);
+}
+
+.wishlist-page__image {
+  width: 100%;
+  height: 190px;
+  object-fit: contain;
+}
+
+.wishlist-page__category {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.72rem;
+  color: #87ceeb;
+}
+
+.wishlist-page__item-title {
+  color: #f7fbff;
+}
+
+.wishlist-page__price {
+  color: rgba(255, 255, 255, 0.76);
+}
+
+.wishlist-page__actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.wishlist-page__link,
+.wishlist-page__button {
+  border: none;
+  border-radius: 999px;
+  padding: 10px 14px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.wishlist-page__link {
+  background: linear-gradient(135deg, #8fd7ff, #4c8fcb);
+  color: #081019;
+}
+
+.wishlist-page__link--ghost,
+.wishlist-page__button {
+  background: rgba(255, 255, 255, 0.06);
+  color: #d7ecff;
+}
+
+@media (max-width: 1024px) {
+  .wishlist-page__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .wishlist-page {
+    padding: 16px 12px 28px;
+  }
+
+  .wishlist-page__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .wishlist-page__link,
+  .wishlist-page__button {
+    width: 100%;
+    justify-content: center;
+  }
+}

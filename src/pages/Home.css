@@ -1,0 +1,140 @@
+.home-page {
+  display: grid;
+  gap: 28px;
+  padding: 24px 20px 40px;
+  background:
+    radial-gradient(circle at top, rgba(135, 206, 235, 0.14), transparent 35%),
+    linear-gradient(180deg, rgba(9, 14, 24, 0.98), rgba(0, 0, 0, 1));
+}
+
+.home-page__hero {
+  min-height: 48vh;
+  display: grid;
+  place-items: center;
+}
+
+.home-page__panel,
+.home-page__featured {
+  border-radius: 28px;
+  border: 1px solid rgba(135, 206, 235, 0.16);
+  background: rgba(7, 12, 20, 0.74);
+  backdrop-filter: blur(12px);
+}
+
+.home-page__panel {
+  width: min(100%, 860px);
+  padding: 56px 40px;
+  text-align: center;
+  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.32);
+}
+
+.home-page__eyebrow {
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.78rem;
+  color: #87ceeb;
+}
+
+.home-page__title {
+  margin: 0 0 18px;
+  color: #f7fbff;
+  font-size: clamp(2.6rem, 7vw, 4.8rem);
+  line-height: 0.98;
+}
+
+.home-page__subtitle {
+  max-width: 640px;
+  margin: 0 auto;
+  line-height: 1.75;
+  color: rgba(255, 255, 255, 0.76);
+}
+
+.home-page__actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+
+.home-page__button,
+.home-page__browse-link,
+.home-page__retry {
+  border: none;
+  border-radius: 999px;
+  padding: 12px 18px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.home-page__button--primary,
+.home-page__retry {
+  background: linear-gradient(135deg, #8fd7ff, #4c8fcb);
+  color: #081019;
+}
+
+.home-page__button--ghost,
+.home-page__browse-link {
+  background: rgba(255, 255, 255, 0.06);
+  color: #d7ecff;
+}
+
+.home-page__featured {
+  padding: 24px;
+}
+
+.home-page__section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 16px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.home-page__section-title {
+  color: #f7fbff;
+}
+
+.home-page__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.home-page__status,
+.home-page__status-card {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.76);
+}
+
+@media (max-width: 1024px) {
+  .home-page__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .home-page {
+    padding: 16px 12px 28px;
+  }
+
+  .home-page__panel,
+  .home-page__featured {
+    padding: 24px 18px;
+    border-radius: 22px;
+  }
+}
+
+@media (max-width: 560px) {
+  .home-page__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-page__button,
+  .home-page__browse-link {
+    width: 100%;
+    justify-content: center;
+  }
+}
